@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>دعوة خطوبة | عبد الوهاب &amp; رضوى</title>
+  <title>دعوة حفل زفاف | Mahmoud &amp; Esraa</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -26,7 +26,7 @@
       --ink: #3c2f1f;
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
     }
@@ -54,7 +54,6 @@
       font-family: 'Aref Ruqaa', serif;
     }
 
-    /* Mobile-first invitation frame */
     .phone-frame {
       width: 100%;
       max-width: 460px;
@@ -76,7 +75,6 @@
       }
     }
 
-    /* Gatefold Olive-Green & Champagne Cover */
     .gatefold-cover {
       position: fixed;
       inset: 0;
@@ -134,7 +132,6 @@
       transform: rotateY(-112deg);
     }
 
-    /* Central Scalloped Medallion Lock */
     .medallion-lock {
       position: fixed;
       top: 50%;
@@ -162,7 +159,6 @@
       transform: translate(-50%, -50%) scale(1.25);
     }
 
-    /* Stage Curtains Reveal */
     .curtain-stage {
       position: relative;
       overflow: hidden;
@@ -210,7 +206,6 @@
       transform: translateX(-84%) skewY(3deg);
     }
 
-    /* Fluted Countdown Card */
     .fluted-box {
       background:
         repeating-linear-gradient(
@@ -225,18 +220,6 @@
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 8px 18px rgba(60, 47, 31, 0.08);
     }
 
-    /* Arched Photo Card */
-    .arch-card {
-      border-radius: 110px 110px 16px 16px;
-      border: 2px solid rgba(185, 143, 61, 0.6);
-      overflow: hidden;
-      background: #f3e8d4;
-      box-shadow: 0 10px 24px rgba(60, 47, 31, 0.1);
-      aspect-ratio: 3 / 4;
-      position: relative;
-    }
-
-    /* Scroll Reveal */
     .reveal-section {
       opacity: 0;
       transform: translateY(22px);
@@ -254,7 +237,6 @@
       -webkit-text-fill-color: transparent;
     }
 
-    /* Slow-motion drop entrance for couple names */
     @keyframes slowMotionNameDrop {
       0% {
         opacity: 0;
@@ -287,9 +269,8 @@
 <body class="py-4 px-2 sm:py-8 sm:px-4">
 
   <!-- 1. Closed Olive-Green & Champagne Gatefold Cover -->
-  <div id="gatefoldCover" class="gatefold-cover" role="dialog" aria-label="غلاف دعوة الخطوبة">
+  <div id="gatefoldCover" class="gatefold-cover" role="dialog" aria-label="غلاف دعوة عقد القران">
     <div class="gatefold-door right-door flex items-center justify-start p-4">
-      <!-- Embossed Botanical Leaves SVG -->
       <svg class="w-full h-full text-[#e8d5b5]/35" viewBox="0 0 240 600" fill="none">
         <path d="M220 40 C130 85, 75 160, 45 260 M195 110 C150 105, 120 120, 100 140 M180 175 C130 175, 95 195, 75 220 M160 240 C115 245, 85 268, 65 295" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
         <path d="M225 560 C135 510, 80 435, 50 340 M190 490 C145 495, 115 478, 95 458" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
@@ -305,7 +286,7 @@
   </div>
 
   <!-- Central Scalloped Medallion Lock Button -->
-  <button id="medallionLock" type="button" class="medallion-lock" aria-label="اضغط لفتح الدعوة">
+  <button id="medallionLock" type="button" class="medallion-lock" aria-label="اضغط لفتح دعوة عقد القران">
     <div class="relative w-32 h-32 flex items-center justify-center">
       <svg class="w-full h-full drop-shadow-xl" viewBox="0 0 160 160" fill="none">
         <path
@@ -331,8 +312,8 @@
   <!-- Main Mobile Invitation Frame -->
   <div id="invitationRoot" class="phone-frame">
 
-    <!-- Hidden audio element for easy src editing / hosting without visible UI -->
-    <audio id="invitationAudio" src="ادخلي عمري.mp3" preload="auto" loop></audio>
+    <!-- Hidden audio element -->
+    <audio id="invitationAudio" src="audio.mp3" preload="auto" loop playsinline webkit-playsinline></audio>
 
     <!-- 2. Curtain Reveal & Garden Courtyard Hero -->
     <section class="curtain-stage px-5 pt-10 pb-8 text-center">
@@ -341,14 +322,14 @@
 
       <div class="relative z-30 space-y-3">
         <p class="font-calligraphy text-base sm:text-lg font-bold tracking-wide text-[#8a641e]">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-        <p class="text-xs font-semibold text-[#5d4728]">نتشرف بدعوتكم لحضور حفل خطوبتنا</p>
+        <p class="text-xs font-semibold text-[#5d4728]">نتشرف بدعوتكم لحضور حفل زفاف</p>
         <h1 id="coupleNamesHeading" class="couple-names-slo-mo font-calligraphy text-4xl sm:text-5xl font-bold gold-text leading-tight flex flex-col items-center gap-1">
-          <span>عبد الوهاب</span>
+          <span>Mahmoud</span>
           <span class="text-xl sm:text-2xl text-[#8a641e] font-normal">&amp;</span>
-          <span>رضوى</span>
+          <span>Esraa</span>
         </h1>
-        <p class="text-sm font-semibold text-[#5d4316]">5 فبراير 2027 — 7:00 AM</p>
-        <p class="text-xs text-[#6d5838]">قاعة رويال نادي الجلاء مصر الجديدة</p>
+        <p class="text-sm font-semibold text-[#5d4316]">16 يناير 2027 — 7:00 PM</p>
+        <p class="text-xs text-[#6d5838]">قاعة سوليتير فندق ريحانه بلازا العاشر مدينة نصر</p>
       </div>
     </section>
 
@@ -366,7 +347,7 @@
 
       <!-- 4. Live Countdown Timer -->
       <section class="reveal-section text-center space-y-3">
-        <h2 class="font-calligraphy text-2xl font-bold gold-text">العد التنازلي لفرحتنا</h2>
+        <h2 class="font-calligraphy text-2xl font-bold gold-text">العد التنازلي لعقد القران</h2>
         <div class="grid grid-cols-4 gap-2">
           <div class="fluted-box py-3 px-1">
             <div id="cdDays" class="text-2xl font-bold text-[#5d4316]">000</div>
@@ -386,9 +367,9 @@
           </div>
         </div>
         <div class="inline-flex items-center justify-center gap-2 rounded-full bg-[#fffaf2] border border-[#c89d45]/50 px-4 py-1.5 text-xs sm:text-sm font-bold text-[#5d4316] shadow-sm">
-          <span>5/2/2027 @ 7:00 AM</span>
+          <span>16/1/2027 @ 7:00 PM</span>
           <span class="text-[#9a7228]">•</span>
-          <span>يوم الجمعة</span>
+          <span>يوم السبت</span>
         </div>
       </section>
 
@@ -399,29 +380,30 @@
         </div>
         <h2 class="font-calligraphy text-2xl font-bold gold-text">برنامج الحفل</h2>
         <div class="rounded-xl bg-[#f9f1e2] p-4 space-y-1.5 text-sm">
-          <p class="font-bold text-[#3c2f1f] text-base">الزفة / حفل الخطوبة</p>
-          <p class="text-[#6e5018]">5 فبراير 2027 — 7:00 AM</p>
-          <p class="text-[#5d4c34]">قاعة رويال نادي الجلاء مصر الجديدة</p>
+          <p class="font-bold text-[#3c2f1f] text-base">حفل زفاف</p>
+          <p class="text-[#6e5018]">16 يناير 2027 — 7:00 PM</p>
+          <p class="text-[#5d4c34]">قاعة سوليتير فندق ريحانه بلازا العاشر مدينة نصر</p>
         </div>
       </section>
 
       <!-- 6. Venue & Map Card -->
       <section class="reveal-section rounded-2xl bg-[#fffaf2] border border-[#c89d45]/45 p-5 space-y-3 text-center">
         <h2 class="font-calligraphy text-2xl font-bold gold-text">مكان الحفل</h2>
-        <p class="text-sm font-semibold text-[#4b3a24]">قاعة رويال نادي الجلاء مصر الجديدة</p>
+        <p class="text-sm font-semibold text-[#4b3a24]">قاعة سوليتير فندق ريحانه بلازا العاشر مدينة نصر</p>
+        <p class="text-xs text-[#6d5838]" dir="ltr">first, oasis Road, Al Hay Al Asher, Nasr City, Cairo Governorate 11765</p>
 
         <div class="rounded-xl overflow-hidden border border-[#c89d45]/40 bg-[#efe6d6]">
           <iframe
-            title="خريطة قاعة رويال نادي الجلاء مصر الجديدة"
+            title="خريطة موقع الحفل"
             class="w-full h-44 border-0"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.openstreetmap.org/export/embed.html?bbox=31.305%2C30.085%2C31.355%2C30.125&layer=mapnik&marker=30.105%2C31.330">
+            src="https://www.google.com/maps?q=first%2C+oasis+Road%2C+Al+Hay+Al+Asher%2C+Nasr+City%2C+Cairo+Governorate+11765&output=embed">
           </iframe>
         </div>
 
         <a
-          href="https://www.google.com/maps/search/?api=1&query=%D9%82%D8%A7%D8%B9%D8%A9+%D8%B1%D9%88%D9%8A%D8%A7%D9%84+%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1+%D9%85%D8%B5%D8%B1+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9"
+          href="https://www.google.com/maps/search/?api=1&query=first%2C+oasis+Road%2C+Al+Hay+Al+Asher%2C+Nasr+City%2C+Cairo+Governorate+11765"
           target="_blank"
           rel="noopener noreferrer"
           class="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-l from-[#7d5b1c] via-[#b98f3d] to-[#967026] px-6 py-2.5 text-sm font-bold text-[#fffaf2] shadow hover:brightness-105 transition"
@@ -469,7 +451,7 @@
             <textarea
               id="guestMessage"
               rows="3"
-              placeholder="ألف مبروك عبد الوهاب ورضوى..."
+              placeholder="ألف مبروك Mahmoud & Esraa..."
               class="w-full rounded-xl border border-[#c89d45]/50 bg-[#fdf8ef] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#8a641e]"
             ></textarea>
           </div>
@@ -478,7 +460,7 @@
             type="submit"
             class="w-full rounded-xl bg-[#4c5742] hover:bg-[#3e4835] text-[#fffaf2] py-2.5 text-sm font-bold shadow transition"
           >
-            إرسال التأكيد
+            إرسال التأكيد عبر واتساب
           </button>
         </form>
 
@@ -492,7 +474,7 @@
         <p class="text-xs text-[#5d4728] leading-relaxed">
           حضوركم هو أجمل هدية لنا، ودمتم بخير ومسرات.
         </p>
-        <p class="font-calligraphy text-xl font-bold text-[#4b3a24]">عبد الوهاب &amp; رضوى</p>
+        <p class="font-calligraphy text-xl font-bold text-[#4b3a24]">Mahmoud &amp; Esraa</p>
 
         <div class="pt-2 flex items-center justify-center gap-2 flex-wrap">
           <button
@@ -517,47 +499,77 @@
 
   <script>
     (function () {
+      const WHATSAPP_NUMBER = '201063890099';
+
       const gatefoldCover = document.getElementById('gatefoldCover');
       const medallionLock = document.getElementById('medallionLock');
       const invitationRoot = document.getElementById('invitationRoot');
       const reopenCoverBtn = document.getElementById('reopenCoverBtn');
       const invitationAudio = document.getElementById('invitationAudio');
       const AUDIO_START_SECONDS = 67; // 1:07
+      let shouldSeekToOffset = false;
 
-      function seekToStartOffset() {
-        if (!invitationAudio) return;
+      function seekAudioToOffset() {
+        if (!invitationAudio) return false;
         try {
-          if (invitationAudio.readyState >= 1 && Math.abs(invitationAudio.currentTime - AUDIO_START_SECONDS) > 1) {
+          const hasDuration = Number.isFinite(invitationAudio.duration) && invitationAudio.duration > AUDIO_START_SECONDS;
+          if (invitationAudio.readyState >= 1 && (!Number.isFinite(invitationAudio.duration) || hasDuration)) {
             invitationAudio.currentTime = AUDIO_START_SECONDS;
+            return true;
           }
-        } catch (err) {
-          // Ignore seek errors before metadata is ready
-        }
+        } catch (err) {}
+        return false;
       }
 
       if (invitationAudio) {
-        invitationAudio.addEventListener('loadedmetadata', seekToStartOffset, { once: true });
-        invitationAudio.addEventListener('canplay', seekToStartOffset, { once: true });
+        invitationAudio.addEventListener('loadedmetadata', () => {
+          if (shouldSeekToOffset) seekAudioToOffset();
+        });
+
+        invitationAudio.addEventListener('canplay', () => {
+          if (shouldSeekToOffset && invitationAudio.currentTime < 2) {
+            seekAudioToOffset();
+          }
+        });
+
+        invitationAudio.addEventListener('playing', () => {
+          if (!shouldSeekToOffset) return;
+          if (invitationAudio.currentTime < AUDIO_START_SECONDS - 1) {
+            seekAudioToOffset();
+          }
+          shouldSeekToOffset = false;
+        });
       }
 
-      function tryPlayAudioFromOffset() {
+      function playAudioFromOffset() {
         if (!invitationAudio) return;
+        shouldSeekToOffset = true;
         try {
-          if (invitationAudio.readyState >= 1) {
-            invitationAudio.currentTime = AUDIO_START_SECONDS;
+          if (invitationAudio.readyState === 0) {
+            invitationAudio.load();
           }
+          seekAudioToOffset();
           const playPromise = invitationAudio.play();
-          if (playPromise && typeof playPromise.catch === 'function') {
-            playPromise.catch(() => {
-              // Autoplay blocked by browser policy until next gesture
-            });
+          if (playPromise && typeof playPromise.then === 'function') {
+            playPromise.then(() => {
+              if (shouldSeekToOffset && invitationAudio.currentTime < AUDIO_START_SECONDS - 1) {
+                seekAudioToOffset();
+              }
+              shouldSeekToOffset = false;
+            }).catch(() => {});
           }
-        } catch (err) {
-          // Ignore playback errors if file is not yet hosted
-        }
+        } catch (err) {}
       }
 
-      // Replay slow-motion drop animation on each open
+      function stopAndResetAudio() {
+        if (!invitationAudio) return;
+        shouldSeekToOffset = false;
+        try {
+          invitationAudio.pause();
+          seekAudioToOffset();
+        } catch (err) {}
+      }
+
       function replayNamesSlowMo() {
         const heading = document.getElementById('coupleNamesHeading');
         if (!heading) return;
@@ -566,38 +578,42 @@
         heading.style.animation = '';
       }
 
-      // Open gatefold doors & reveal curtains
       function openInvitation() {
-        medallionLock.classList.add('is-gone');
-        gatefoldCover.classList.add('is-opening');
-        invitationRoot.classList.add('invitation-unlocked');
+        if (medallionLock) medallionLock.classList.add('is-gone');
+        if (gatefoldCover) {
+          gatefoldCover.classList.remove('is-hidden');
+          gatefoldCover.classList.add('is-opening');
+        }
+        if (invitationRoot) invitationRoot.classList.add('invitation-unlocked');
         replayNamesSlowMo();
-        tryPlayAudioFromOffset();
+        playAudioFromOffset();
 
         setTimeout(() => {
-          gatefoldCover.classList.add('is-hidden');
+          if (gatefoldCover) gatefoldCover.classList.add('is-hidden');
         }, 620);
       }
 
       function closeInvitation() {
-        invitationRoot.classList.remove('invitation-unlocked');
-        gatefoldCover.classList.remove('is-hidden');
+        stopAndResetAudio();
+        if (invitationRoot) invitationRoot.classList.remove('invitation-unlocked');
+        if (gatefoldCover) gatefoldCover.classList.remove('is-hidden');
         requestAnimationFrame(() => {
           requestAnimationFrame(() => {
-            gatefoldCover.classList.remove('is-opening');
-            medallionLock.classList.remove('is-gone');
+            if (gatefoldCover) gatefoldCover.classList.remove('is-opening');
+            if (medallionLock) medallionLock.classList.remove('is-gone');
           });
         });
       }
 
-      medallionLock.addEventListener('click', openInvitation);
-      reopenCoverBtn.addEventListener('click', () => {
-        closeInvitation();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
+      if (medallionLock) medallionLock.addEventListener('click', openInvitation);
+      if (reopenCoverBtn) {
+        reopenCoverBtn.addEventListener('click', () => {
+          closeInvitation();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
 
-      // Countdown Timer to 2027-02-05T07:00:00
-      const targetDate = new Date('2027-02-05T07:00:00').getTime();
+      const targetDate = new Date('2027-01-16T19:00:00').getTime();
       const cdDays = document.getElementById('cdDays');
       const cdHours = document.getElementById('cdHours');
       const cdMinutes = document.getElementById('cdMinutes');
@@ -611,15 +627,14 @@
         const minutes = Math.floor((diff / (1000 * 60)) % 60);
         const seconds = Math.floor((diff / 1000) % 60);
 
-        cdDays.textContent = String(days).padStart(3, '0');
-        cdHours.textContent = String(hours).padStart(2, '0');
-        cdMinutes.textContent = String(minutes).padStart(2, '0');
-        cdSeconds.textContent = String(seconds).padStart(2, '0');
+        if (cdDays) cdDays.textContent = String(days).padStart(3, '0');
+        if (cdHours) cdHours.textContent = String(hours).padStart(2, '0');
+        if (cdMinutes) cdMinutes.textContent = String(minutes).padStart(2, '0');
+        if (cdSeconds) cdSeconds.textContent = String(seconds).padStart(2, '0');
       }
       updateCountdown();
       setInterval(updateCountdown, 1000);
 
-      // RSVP Toggle & Submission
       let selectedStatus = 'نعم سأحضر بكل سرور';
       const choices = document.querySelectorAll('.rsvp-choice');
       choices.forEach((btn) => {
@@ -634,47 +649,81 @@
 
       const rsvpForm = document.getElementById('rsvpForm');
       const rsvpConfirmation = document.getElementById('rsvpConfirmation');
-      rsvpForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('guestName').value.trim();
-        if (!name) return;
-        rsvpConfirmation.textContent = `شكراً يا ${name}، تم تسجيل ردك (${selectedStatus}) بنجاح.`;
-        rsvpConfirmation.classList.remove('hidden');
-        rsvpForm.reset();
-      });
+      if (rsvpForm) {
+        rsvpForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('guestName').value.trim();
+          const message = document.getElementById('guestMessage').value.trim();
+          if (!name) return;
 
-      // Copy Link Action
+          const lines = [
+            'تأكيد حضور دعوة حفل زفاف (Mahmoud & Esraa)',
+            `الاسم: ${name}`,
+            `الحالة: ${selectedStatus}`,
+          ];
+          if (message) lines.push(`الرسالة: ${message}`);
+
+          const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+
+          if (rsvpConfirmation) {
+            rsvpConfirmation.innerHTML = `
+              <div>شكراً يا ${name}، تم تجهيز ردك (${selectedStatus}).</div>
+              <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 underline font-bold text-[#2f4b23]">
+                افتح واتساب لإرسال الرسالة
+              </a>
+            `;
+            rsvpConfirmation.classList.remove('hidden');
+          }
+
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+          rsvpForm.reset();
+        });
+      }
+
       const copyLinkBtn = document.getElementById('copyLinkBtn');
       const copyFeedback = document.getElementById('copyFeedback');
-      copyLinkBtn.addEventListener('click', () => {
-        const tempInput = document.createElement('input');
-        tempInput.value = window.location.href;
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        try {
-          document.execCommand('copy');
-          copyFeedback.textContent = 'تم نسخ رابط الدعوة';
-        } catch (err) {
-          copyFeedback.textContent = 'تعذر النسخ تلقائياً';
-        }
-        document.body.removeChild(tempInput);
-        setTimeout(() => {
-          copyFeedback.textContent = '';
-        }, 2400);
-      });
-
-      // Scroll Reveal Observer
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
+      if (copyLinkBtn) {
+        copyLinkBtn.addEventListener('click', () => {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(window.location.href).then(() => {
+              if (copyFeedback) copyFeedback.textContent = 'تم نسخ رابط الدعوة';
+            }).catch(() => {
+              if (copyFeedback) copyFeedback.textContent = 'تعذر النسخ تلقائياً';
+            });
+          } else {
+            const tempInput = document.createElement('input');
+            tempInput.value = window.location.href;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+              document.execCommand('copy');
+              if (copyFeedback) copyFeedback.textContent = 'تم نسخ رابط الدعوة';
+            } catch (err) {
+              if (copyFeedback) copyFeedback.textContent = 'تعذر النسخ تلقائياً';
             }
-          });
-        },
-        { threshold: 0.12 }
-      );
-      document.querySelectorAll('.reveal-section').forEach((sec) => observer.observe(sec));
+            document.body.removeChild(tempInput);
+          }
+          setTimeout(() => {
+            if (copyFeedback) copyFeedback.textContent = '';
+          }, 2400);
+        });
+      }
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        document.querySelectorAll('.reveal-section').forEach((sec) => observer.observe(sec));
+      } else {
+        document.querySelectorAll('.reveal-section').forEach((sec) => sec.classList.add('is-visible'));
+      }
     })();
   </script>
 </body>
